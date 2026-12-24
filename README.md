@@ -84,7 +84,7 @@ I'm always open to **internships**, **collaborations**, and opportunities where 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48"/>
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48"/>
-<img src="https://github.com/Durgesh729/Durgesh729/blob/main/assets/Statistics.gif" width="150" alt="Statistics"/>
+<img src="https://github.com/Durgesh729/Durgesh729/blob/main/assets/Statistics.gif" width="100" alt="Statistics"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48"/>
 <br>
 </p>
@@ -94,8 +94,8 @@ I'm always open to **internships**, **collaborations**, and opportunities where 
       <p align="center">
         <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/29fd6286-4e7b-4d6c-818f-c4765d5e39a9" width="75" alt="HTML"/>
         <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/67f477ed-6624-42da-99f0-1a7b1a16eecb" width="75" alt="CSS"/>
-        <img src="https://github.com/Durgesh729/Durgesh729/blob/main/assets/Power%20BI.gif" width="150" alt="Power BI"/>
-        <img src="https://github.com/Durgesh729/Durgesh729/blob/main/assets/Excel.gif" width="150" alt="Excel"/>
+        <img src="https://github.com/Durgesh729/Durgesh729/blob/main/assets/Power%20BI.gif" width="100" alt="Power BI"/>
+        <img src="https://github.com/Durgesh729/Durgesh729/blob/main/assets/Excel.gif" width="100" alt="Excel"/>
         <img src=https://github.com/Durgesh729/Durgesh729/blob/main/assets/dk47mm0vkovjmt063n.gif width="75" alt="Docker"/>
         <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="75" alt="git"/>
         <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="75" alt="GitHub"/>
